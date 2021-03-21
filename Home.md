@@ -7,9 +7,13 @@ Welcome to the MackieC4_P3 wiki!
 5. https://structure-void.com/ableton-live-midi-remote-scripts/ overview page of 3 and 4
 6. https://intellij-support.jetbrains.com/hc/en-us/community/posts/360006921160-virtual-environment-for-developing-Ableton-Live-Midi-Remote-scripts-in-PyCharm?page=1 Pycharm community thread about Remote Scripting in pycharm
 7. Introduction to _framework classes by Hanz Petrov. Very old (2010) but still very very useful, if you don't want to write everything by hand/yourself.
+
    Part 1: http://remotescripts.blogspot.com/2010/03/introduction-to-framework-classes.html 
+
    Part 2: http://remotescripts.blogspot.com/2010/04/introduction-to-framework-classes-2.html
+
    Part 3: http://remotescripts.blogspot.com/2010/05/introduction-to-framework-classes-3.html
+
    Part 4: http://remotescripts.blogspot.com/2010/09/introduction-to-framework-classes-4.html
 
    Probably makes sense though to use ableton.v2 instead of _framework nowadays 
