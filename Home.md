@@ -1,6 +1,7 @@
 Welcome to the MackieC4_P3 wiki!
 
-# How to get this script into Live: [Download and install script](https://github.com/markusschloesser/MackieC4_P3/wiki/How-To-download-and-use-this-Mackie-C4-Remote-Script-in-Ableton-Live)
+# How to get this script into Live: 
+[Download and install script](https://github.com/markusschloesser/MackieC4_P3/wiki/How-To-download-and-use-this-Mackie-C4-Remote-Script-in-Ableton-Live)
 
 
 # Helpful links (mainly for dev):
