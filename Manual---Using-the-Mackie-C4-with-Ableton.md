@@ -1,0 +1,26 @@
+# What can you do with the script and the Mackie C4 in Ableton (aka the manual).
+At the moment the script only supports 2 of the 4 possible modes, "chan strip" and "track" mode.
+
+## "Chan strip" mode shows the track and the devices currently on that track.
+
+In Chan strip mode you can currently:
+1. edit the send amounts of the selected track, 
+2. switch to a device via pressing one of the vpots in row 2
+3. bank to more devices, should you have more than 8 on a track
+4. the top row also allows you to fold and unfold group tracks. This also works for nested groups and tracks which are IN a group. Just press the vpot underneath fold / unfold group (only displayed if you are on a group or grouped track)
+5. arm / unarm track
+6. mute / unmute track
+7. edit volume of track or group track
+8. edit panning
+
+## "Track" mode shows the currently selected device
+You can:
+1. Switch devices by either "Slot up/down" when in Track mode, or go to chan strip mode and press one of the vpots in row 2. The currently selected device is displayed with its name in the top row display.
+2. All parameters of a device (which are exposed *), are shown on the lower 3 displays (in total 24) and can be edited by turning the vpots. If there is a default value given by the plug-in, pressing the vpot will choose said default value. The top row will display the parameters name, the lower the parameter value. Also the encoder ring around each vpot will indicate the current value.
+3. If a device has more than 24 parameters the top right display will indicate this with banking arrows. You can change parameter banks by either pressing the right most two vpots in top row or by the "Parameter/Bank" arrows. Currently a maximum of 128 parameters are supported.  
+4. The amount of characters that can be shown per parameter name /display segment is limited to 6 characters. An automatic abbreviation of the amount of characters is done.
+
+
+
+
+'* not all plug-ins exposed their parameters initially. Here's how to do that manually: [Ableton - expose plug-in parameters](https://help.ableton.com/hc/en-us/articles/209073089-Saving-plug-in-parameter-configurations)
