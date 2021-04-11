@@ -1,5 +1,9 @@
 Welcome to the MackieC4_P3 wiki!
-# Helpful links:
+
+# How to get this script into Live: [Download and install script](https://github.com/markusschloesser/MackieC4_P3/wiki/How-To-download-and-use-this-Mackie-C4-Remote-Script-in-Ableton-Live)
+
+
+# Helpful links (mainly for dev):
 1. https://nsuspray.github.io/Live_API_Doc/8.2.7-10.1.0.xml API / LOM version comparison
 2. https://structure-void.com/AbletonLiveRemoteScripts_Docs/_Framework/ _frameworks API doc
 3. https://github.com/gluon/AbletonLive9_RemoteScripts
