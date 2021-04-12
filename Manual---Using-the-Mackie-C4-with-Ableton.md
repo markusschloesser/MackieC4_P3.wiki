@@ -37,4 +37,4 @@ This is for Song or Global toggles. Currently has 8 features for the top row of 
 ***
 
 
-'* not all plug-ins exposed their parameters initially. Here's how to do that manually: [Ableton - expose plug-in parameters](https://help.ableton.com/hc/en-us/articles/209073089-Saving-plug-in-parameter-configurations)
+'* not all plug-ins expose their parameters initially. Here's how to do that manually: [Ableton - expose plug-in parameters](https://help.ableton.com/hc/en-us/articles/209073089-Saving-plug-in-parameter-configurations)
