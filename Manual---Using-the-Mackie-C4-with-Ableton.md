@@ -22,7 +22,7 @@ Shows the currently selected device, you can:
 4. The amount of characters that can be shown per parameter name /display segment is limited to 6 characters. An automatic abbreviation of the amount of characters is done.
 
 ## "Function" mode 
-Currently has 8 features for the top row of vpot encoders. Pressing/Clicking them you can:
+This is for Song or Global toggles. Currently has 8 features for the top row of vpot encoders. Pressing/Clicking them you can:
 1. Follow / Unfollow Song
 2. Loop on / off
 3. switch between Clip view and Detail/Device view
