@@ -1,7 +1,8 @@
 # What can you do with the script and the Mackie C4 in Ableton (aka the manual).
 At the moment the script only supports 2 of the 4 possible modes, "chan strip" and "track" mode.
 
-## "Chan strip" mode shows the track and the devices currently on that track.
+## "Chan strip" mode 
+Shows the current track and the devices currently on that track.
 
 In Chan strip mode you can currently:
 1. edit the send amounts of the selected track, 
@@ -13,14 +14,27 @@ In Chan strip mode you can currently:
 7. edit volume of track or group track
 8. edit panning
 
-## "Track" mode shows the currently selected device
-You can:
+## "Track" mode 
+Shows the currently selected device, you can:
 1. Switch devices by either "Slot up/down" when in Track mode, or go to chan strip mode and press one of the vpots in row 2. The currently selected device is displayed with its name in the top row display.
 2. All parameters of a device (which are exposed *), are shown on the lower 3 displays (in total 24) and can be edited by turning the vpots. If there is a default value given by the plug-in, pressing the vpot will choose said default value. The top row will display the parameters name, the lower the parameter value. Also the encoder ring around each vpot will indicate the current value.
 3. If a device has more than 24 parameters the top right display will indicate this with banking arrows. You can change parameter banks by either pressing the right most two vpots in top row or by the "Parameter/Bank" arrows. Currently a maximum of 128 parameters are supported.  
 4. The amount of characters that can be shown per parameter name /display segment is limited to 6 characters. An automatic abbreviation of the amount of characters is done.
 
+## "Function" mode 
+Currently has 8 features for the top row of vpot encoders. Pressing/Clicking them you can:
+1. Follow / Unfollow Song
+2. Loop on / off
+3. switch between Clip view and Detail/Device view
+4. switch between Session and Arrangement view
+5. show / hide Live's browser panel
+6. unsolo all (if there are solo'd tracks)
+7. unmute all (if there are muted tracks)
+8. BTA / Back to arrangement
 
+
+
+***
 
 
 '* not all plug-ins exposed their parameters initially. Here's how to do that manually: [Ableton - expose plug-in parameters](https://help.ableton.com/hc/en-us/articles/209073089-Saving-plug-in-parameter-configurations)
