@@ -1,5 +1,5 @@
 # What can you do with the script and the Mackie C4 in Ableton (aka the manual).
-At the moment the script only supports 2 of the 4 possible modes, "chan strip" and "track" mode.
+At the moment the script supports 3 of the 4 possible modes, "chan strip", "track" and "function" mode.
 
 ## "Chan strip" mode 
 Shows the current track and the devices currently on that track.
