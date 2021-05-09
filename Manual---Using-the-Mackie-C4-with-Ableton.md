@@ -23,7 +23,7 @@ Shows the currently selected device, you can:
 4. The amount of characters that can be shown per parameter name /display segment is limited to 6 characters. An automatic abbreviation of the amount of characters is done.
 
 ## "Function" mode 
-This is for Song or Global toggles. Currently has 8 features for the top row of vpot encoders. Pressing/Clicking them you can:
+This is for Song or Global toggles. Currently has 11 features for the top rows of vpot encoders. Pressing/Clicking them you can:
 1. Follow / Unfollow Song
 2. Loop on / off
 3. switch between Clip view and Detail/Device view
@@ -34,9 +34,10 @@ This is for Song or Global toggles. Currently has 8 features for the top row of 
 8. BTA / Back to arrangement
 9. undo (also of course multiple times, vpot and display show, if there's anything to undo)
 10. redo (also of course multiple times, vpot and display show, if there's anything to redo)
-
+11. overdub on/off
+check https://github.com/markusschloesser/MackieC4_P3/issues/65 for current implementation status
 
 ***
 
 
-'* not all plug-ins expose their parameters initially. Here's how to do that manually: [Ableton - expose plug-in parameters](https://help.ableton.com/hc/en-us/articles/209073089-Saving-plug-in-parameter-configurations)
+'* not all plug-ins expose their parameters initially. Here's how to do that manually: [Ableton - expose plug-in parameters](https://help.ableton.com/hc/en-us/articles/209073089-Saving-plug-in-parameter-configurations) for m4l devices it is a bit more complicated. For that you need to open the device in maxforlive, go to "Parameters" and set the visibility of the parameter you want to "visible and automatable (or something like this) and then store the device.
