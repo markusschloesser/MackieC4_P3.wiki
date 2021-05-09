@@ -38,6 +38,8 @@ This is for Song or Global toggles. Currently has 11 features for the top rows o
 check https://github.com/markusschloesser/MackieC4_P3/issues/65 for current implementation status
 
 ***
+How does is look like?
+![Picture of lit up C4](https://lh3.googleusercontent.com/sWHFho9IAj9CWlhHvSXF2wmEWY3hhb0ojxmnxWddj46ssGGq6JKorpXyyvkqaFMiHHdNiTUeyZWmLeEs6Jj7NehYXl4rFK6EAuyet3lVJ9ELkTeetWuBeeCQ3mwXy3-OWXwtOOf8pwix_gJhpUFKL1N7Fhut1gWFAnzbnxMK0RLiLIIfQeC_h2KiHmCmE4C1I0dTGDgZMi87loITiaZpsEM7Pk8JVwdPssMN4si36BETU05u4vNSbs9bbB1jOhT1ymMCnNJpoA85ZI3HSXoSX6CzcE7whEBiRDmTX0Vzc_zGHywOl1F-10W_NYzA41RrIR0r40-0WVp8a8Xf6hSm81B6C5UzZoqAFsXEwjNJdrQ3wWh34Pku59jDL_AZoiz4HKQGkMn-6jcAuwx1b6QTGiFdy1FBGSNnPNCyCpDko_Z0fVZZnLP-n1LxvWAAM4-nmY5TEYx2XBRNisoagK8XamZDI8fKaJJ3cLYM2uQYYdndEl6SBdP5YLbw2s-Gxd1lhxJLhZxN_-mbfAyrnP48rGg16d_eFqAxvGOuB5ce6XAZjoiAZKvG5xzAuzK3RJhgEUJUW4SYz6JV5ZD2fDTJQr_lJvBcodsamdb_JQRVU9JWczkGVq8XgMQ4G7R5Vx3vxfrHDd9g9mtyCSXvb7WajIf8jEO4wKrQZ2uP0h6TEKrdrryQI2fsrMPTDeti6jQaFrTR0P553sdyK-CKuB0b-eSiZw=w1493-h1989-no?authuser=0)
 
-
-'* not all plug-ins expose their parameters initially. Here's how to do that manually: [Ableton - expose plug-in parameters](https://help.ableton.com/hc/en-us/articles/209073089-Saving-plug-in-parameter-configurations) for m4l devices it is a bit more complicated. For that you need to open the device in maxforlive, go to "Parameters" and set the visibility of the parameter you want to "visible and automatable (or something like this) and then store the device.
+'* not all plug-ins expose their parameters initially. Here's how to do that manually: [Ableton - expose plug-in parameters](https://help.ableton.com/hc/en-us/articles/209073089-Saving-plug-in-parameter-configurations). 
+For m4l devices it is a bit more complicated. For that you need to open the device in maxforlive, go to "Parameters" and set the visibility of the parameter you want to "visible and automatable (or something like this) and then store the device.
