@@ -16,6 +16,7 @@ In Chan strip mode you can:
 7. edit volume of track or group track
 8. edit panning
 9. Solo / Un-Solo the track
+10. Crossfade / Crossfade Assign: On normal tracks, you can assign the track to A, B or none by clicking on the encoder. On the master track you can turn the encoder the crossfade between A and B.
 
 
 
@@ -46,8 +47,13 @@ This is for Song or Global toggles. Currently has 13 features for the top rows o
 9. undo (also of course multiple times, vpot and display show, if there's anything to undo)
 10. redo (also of course multiple times, vpot and display show, if there's anything to redo)
 11. overdub on/off
-12. See Song position pointer or Beat position pointer in the second row over encoder 12 and 13. Pressing encoder 12 will switch between beat and spp mode  
-13. Play, Stop, Continue Play
+12. See the Song position pointer or Beat position pointer in the second row over encoder 12 and 13. Pressing encoder 12 will switch between beat and spp mode. Turning the encoder scrubs/scrolls through the song (like a jog dial on the MCU).
+13. Loop Length: change the loop length
+14. Loop Start: change the loop start position
+15. Scroll / Zoom: In Session mode this encoder scrolls through the tracks and shows the current track name. In Arrange mode it becomes a Zoom function for the arrange window. While still showing the current track name in lower row.
+16. Metronome: enable/disable
+17. Re-enable Automation: If Automation is overwritten (by for example manually changing the track volume on an automated track), the ring of this encoder shows this by lighting up. Pressing the encoder re-enables automation.
+18. Play, Stop, Continue Play
 
 check https://github.com/markusschloesser/MackieC4_P3/issues/65 for current implementation status
 
