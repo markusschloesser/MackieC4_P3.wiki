@@ -53,7 +53,8 @@ This is for Song or Global toggles. Currently has 13 features for the top rows o
 15. Scroll / Zoom: In Session mode this encoder scrolls through the tracks and shows the current track name. In Arrange mode it becomes a Zoom function for the arrange window. While still showing the current track name in lower row.
 16. Metronome: enable/disable
 17. Re-enable Automation: If Automation is overwritten (by for example manually changing the track volume on an automated track), the ring of this encoder shows this by lighting up. Pressing the encoder re-enables automation.
-18. Play, Stop, Continue Play
+18. Scrub Clip with Encoder 19. Scrubs through the selected clip. Basically sets the start point from which to play the clip. Length of section being played is set by Loop length. Pressing the encoder stops scrubbing.
+19. Play, Stop, Continue Play
 
 check https://github.com/markusschloesser/MackieC4_P3/issues/65 for current implementation status
 
