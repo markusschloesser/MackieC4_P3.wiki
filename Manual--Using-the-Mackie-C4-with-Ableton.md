@@ -8,7 +8,8 @@ Shows the current track and the devices currently loaded on that track.
 
 In Chan strip mode you can:
 1. edit the sends amounts of the selected track 
-2. switch to a device via pressing one of the vpots in row 2
+2. switch to a device via pressing one of the vpots in row 2.  
+**Huge Update:** This now also allows direct selection of devices in Racks (RackDevices). All devices in Racks are shown "flattened", so if your rack device has 4 devices **IN** the rack, this row will show 5 devices, the 4 plus the enclosing rack device itself.
 3. bank forward to more devices, should you have more than 8 on a track
 4. the top row also allows you to fold and unfold group tracks. This also works for nested groups and tracks which are IN a group. Just press the vpot underneath fold / unfold group (only displayed if you are on a group track or grouped track)
 5. arm / unarm track
@@ -21,10 +22,12 @@ In Chan strip mode you can:
 
 
 
-## "Track" mode - should be called Device mode, but there's no Device button on the C4
-Shows the currently selected device, you can:
+## "Track" mode  
+(should be called Device mode, but there's no Device button on the C4)
+
 ![PXL_20220925_203311286](https://user-images.githubusercontent.com/59286549/192164514-4fb2979a-a5cc-4dd6-9f2d-098e85bdd9b6.jpg)
 
+Shows the currently selected device and you can:
 1. Switch devices by either "Slot up/down" when in Track mode, or go to channel strip mode and press one of the vpots in row 2. The currently selected device is displayed with its name in the top row display.
 2. All parameters of a device (which are exposed by the plug-in *), are shown on the lower 3 displays (in total 24) and can be edited by turning the vpots. If there is a default value given by the plug-in, pressing the vpot will select said default value. The top row will display the parameter name, the lower the parameter value. Also the encoder ring around each vpot will indicate the current value.
 3. If a device has more than 24 parameters, the top right display will indicate this with banking arrows. You can change parameter banks by either pressing the right most two vpots in top row or by the "Parameter/Bank" arrows. Currently a maximum of 128 parameters are supported.  
@@ -33,9 +36,10 @@ Shows the currently selected device, you can:
 
 
 ## "Function" mode 
-This is for Song or Global toggles. Currently has 13 features for the top rows of vpot encoders. Pressing/Clicking them you can:
+This is for Song or Global toggles. Currently has 19 features for vpot encoders. 
 ![PXL_20220925_203255622](https://user-images.githubusercontent.com/59286549/192164547-6554bc9e-3ac3-478d-89a9-b9041688c932.jpg)
 
+Pressing/Clicking or turning them you can:
 1. Follow / Unfollow Song
 2. Loop on / off
 3. switch between Clip view and Detail/Device view
