@@ -36,10 +36,12 @@ Shows the currently selected device and you can:
 
 
 ## "Function" mode 
-This is for Song or Global toggles. Currently has 19 features for vpot encoders. 
-![PXL_20220925_203255622](https://user-images.githubusercontent.com/59286549/192164547-6554bc9e-3ac3-478d-89a9-b9041688c932.jpg)
+This is for Song or Global toggles. Currently has 20 features for vpot encoders. 
+![image](https://user-images.githubusercontent.com/59286549/217972433-71813713-4fa9-4395-b317-6f9090b86949.png)
+
 
 Pressing/Clicking or turning them you can:
+(the vpots / encoder rings will light up, if there's something you can do or if something is enabled)
 1. Follow / Unfollow Song
 2. Loop on / off
 3. switch between Clip view and Detail/Device view
@@ -58,7 +60,8 @@ Pressing/Clicking or turning them you can:
 16. Metronome: enable/disable
 17. Re-enable Automation: If Automation is overwritten (by for example manually changing the track volume on an automated track), the ring of this encoder shows this by lighting up. Pressing the encoder re-enables automation.
 18. Scrub Clip with Encoder 19. Scrubs through the selected clip. Basically sets the start point from which to play the clip. Length of section being played is set by Loop length. Pressing the encoder stops scrubbing.
-19. Play, Stop, Continue Play
+19. Change BPM / Tempo in steps of 0.25
+20. Play, Stop, Continue Play
 
 check https://github.com/markusschloesser/MackieC4_P3/issues/65 for current implementation status
 
