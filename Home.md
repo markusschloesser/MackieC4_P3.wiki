@@ -24,4 +24,4 @@ Welcome to the MackieC4_P3 wiki!
    Part 4: http://remotescripts.blogspot.com/2010/09/introduction-to-framework-classes-4.html
 
    Probably makes sense though to use ableton.v2 instead of _framework nowadays 
-8. https://docs.google.com/document/d/1-r0w2E3IJiEtCIoQ9j-vnXadDUHAbiswE_HJ5iOh0Yk/edit  about listeners
+8. https://github.com/xot/ElectraOne/blob/main/DOCUMENTATION.md the very good technical documentation by Jaap-Henk about how he does the remote script for the Electra One
