@@ -14,8 +14,8 @@ In Chan strip mode you can:
 4. the top row also allows you to fold and unfold group tracks. This also works for nested groups and tracks which are IN a group. Just press the vpot/encoder "4" underneath fold / unfold group (only displayed if you are on a group track or grouped track)
 5. arm / unarm track (for tracks that are arm-able)
 6. mute / unmute track (for audio or group tracks)
-7. edit volume of track or group track. Clicking the encoder resets the value to 0.0dB
-8. edit panning. Clicking the encoder resets the value to C 
+7. edit volume 🔊 of track or group track. Clicking the encoder resets the value to 0.0dB
+8. edit panning. Clicking the encoder resets the value to Center (C) 
 9. Solo / Un-Solo the track
 10. Crossfade / Crossfade Assign: On normal tracks, you can assign the track to A, B or none by clicking on the encoder. On the master track you can turn the encoder the crossfade between A and B.
 11. Row 1 also indicates if the track is frozen
@@ -48,7 +48,7 @@ Pressing/Clicking or turning them you can:
 
 (the vpots / encoder rings will light up, if there's something you can do or if something is enabled)
 1. Follow / Unfollow Song
-2. Loop on / off
+2. Loop on / off 🔁
 3. switch between Clip view and Detail/Device view
 4. switch between Session and Arrangement view
 5. show / hide Live's browser panel
@@ -62,11 +62,11 @@ Pressing/Clicking or turning them you can:
 13. Loop Length: change the loop length
 14. Loop Start: change the loop start position
 15. Scroll / Zoom: In Session mode this encoder scrolls through the tracks and shows the current track name. In Arrange mode it becomes a Zoom function for the arrange window. While still showing the current track name in lower row.
-16. Metronome: enable/disable
+16. Metronome: enable/disable 
 17. Re-enable Automation: If Automation is overwritten (by for example manually changing the track volume on an automated track), the ring of this encoder shows this by lighting up. Pressing the encoder re-enables automation.
 18. Scrub Clip with Encoder 19. Scrubs through the selected clip. Basically sets the start point from which to play the clip. Length of section being played is set by Loop length. Pressing the encoder stops scrubbing.
 19. Change BPM / Tempo in steps of 0.25
-20. Play, Stop, Continue Play
+20. Play ▶, Stop ⏹, Continue Play
 21. Switch tracks with "Track L" ◀ or "Track R" ▶
 
 check https://github.com/markusschloesser/MackieC4_P3/issues/65 for current implementation status
