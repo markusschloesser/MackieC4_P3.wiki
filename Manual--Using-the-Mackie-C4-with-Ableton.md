@@ -14,7 +14,9 @@ ReadMe for details on how to wire up your midi connections and use the sequencer
 * The Function button activates "song function" mode
 
 ## "Track- Channel Strip" mode 
-Shows the current track and the currently loaded devices on that track.
+<p>Shows mixer channel strip level details about the current "selected" track like track name, the volume and pan settings, the currently loaded devices, and the available 
+sends on that track.
+</p>
 
 [//]: # (![PXL_20220925_203224445]&#40;https://user-images.githubusercontent.com/59286549/192164427-68eeca4d-ff81-42f4-be75-41a93a5b01de.jpg&#41;)
 
@@ -24,34 +26,38 @@ In Track - Channel Strip mode:
 <img src="images/chstMode_row00.jpg" alt="C4 detail"/>
 
 * If a Track has special status such as being frozen or grouped, the status will appear
-<p>The top row of encoders is only mapped to behavior in certain circumstances</p>
+<p>The top row of encoders (1 - 8) is only mapped to behavior in certain circumstances</p>
 
 * If a selected Track is a Group Track or normal grouped Track, you can open/close the Group by pressing the encoder (button) under "fold/unfold" in the top LCD
 * If a selected Track is a nested Group Track, "fold/unfold" works the same way for the nested group and nested-group tracks
-* If a selected Track has more than 8 devices in its "device chain", you can navigate which bank of 8 devices is shown in the upper-middle LCD by pressing the encoder button(s) under "DeviceBank>>" in the top LCD.
+* If a selected Track has more than 8 devices in its "device chain", you can navigate which bank of 8 devices is shown in the upper-middle LCD by pressing the encoder 
+button(s) under "DeviceBank>>" in the top LCD.
    * in the Parameter button group at the bottom of the C4
-        * The "Bank Left" ◀ and "Bank Right" ▶ buttons  are also supposed to be mapped to "device bank navigation", but that functionality seems to be missing.
-        * The "Single Left" ◀ and "Single Right" ▶ buttons allow "selected device navigation" see the Control Buttons section below for more details
-<p>The next LCD down, middle screen 1, shows banks of up to 8 devices at a time in the "device chain" of the selected Track.</p>
+        * The "Bank Left" ◀ and "Bank Right" ▶ buttons  are also mapped to "device bank navigation"
+        * The "Single Left" ◀ and "Single Right" ▶ buttons decrement and increment the value of the last device parameter that changed (if any) see the Control Buttons 
+section below for more details. These two buttons are the only way you can change a device parameter's value from the C4 while in Channel Strip mode (except enable/disable, 
+see below)
+<p>The next LCD down, middle screen 1, displays banks of up to 8 devices at a time in the "device chain" of the selected Track.</p>
 <img src="images/chstMode_row01.jpg" alt="C4 detail"/>
 
 * all "racked devices" on the selected Track are flattened into one device chain for banking and display in this LCD
     * The flattened "device chain" that will display here is limited to 126 devices (7 full banks of 8 devices and an 8th bank limited to 5 devices)
-<p>The next row of encoders down, middle row 1, controls two options for the device named on (middle 1) screen above the encoder</p>
+<p>The next row of encoders down (9 - 16), middle row 1, controls two options for the device named on (middle 1) screen above the encoder</p>
 
-* Turn the encoder knob 
+* Turn the "device" encoder knob 
     * right to activate the device
     * left to deactivate the device
-* Press the encoder button to select the device (in Live) and jump to "Track Device" mode (on the C4)
+* Press the encoder button to select the device (in Live) and change the script mode to "Track Device" mode (on the C4)
     * This works for displayed "rack devices" too
 <p>The next LCD down, middle screen 2, shows the "return track name" and "send level" for one bank of up to 8 return tracks in the Song.
-Note that if a 9th and/or 10th Return Track exists, the info and behavior is mapped to the next LCD and encoder row down (bottom)</p> 
+Note that if a 9th and/or 10th Return Track exists, the info and behavior is mapped to the first two "display segments" / encoders in the next LCD and encoder row 
+down (bottom)</p> 
 <img src="images/chstMode_row02.jpg" alt="C4 detail"/>
 
 * There is no way on the C4 to adjust the send level going to any further return tracks beyond the 10th (see Botton LCD and encoder row next)
-<p>This row of encoders, middle row 2, controls the "send level" going to the return track named on (middle 2) screen above the encoder</p>
+<p>This row of encoders (17 - 24), middle row 2, controls the "send level" going to the return track named on (middle 2) screen above the encoder</p>
 
-* Turn the encoder knob to adjust the send level going to the return track
+* Turn the "send" encoder knob to adjust the signal level going from this track to the associated return track
     * right for more send level
     * left for less send level
 * Press the encoder button to snap the send level to -♾ (no send level)
@@ -65,32 +71,32 @@ the screen displays</p>
 * Track Mute status
 * Track Pan position
 * Track Volume level
-<p>The bottom row of encoders controls the channel strip element named on (bottom) screen above the encoder</p>
+<p>The bottom row of encoders (25 - 32) controls the channel strip element named on the (bottom) screen above the encoder</p>
 
-* Track Crossfader status
+* Track Crossfader status (encoder 27)
     * If a normal or return Track is selected
         * press to cycle activating/including the track in crossfader "group A" or "group B" (or None)
     * If the master Track is selected
         * turn left for "more A" from the crossfader output
         * turn right for "more B" from the crossfader output
         * press for (centered) "equal A and B" from the crossfader output
-* Track Solo status
+* Track Solo status (encoder 28)
     * left for no solo
     * right for solo
     * press for solo/unsolo toggle
-* Track Record Arm (if track is "armable")
+* Track Record Arm (if track is "armable") (encoder 29)
     * left for not armed
     * right for armed
     * press for armed/unarmed toggle
-* Track Mute status
+* Track Mute status (encoder 30)
     * left for no mute
     * right for mute
     * press for mute/unmute toggle
-* Track Pan position
+* Track Pan position (encoder 31)
     * left to pan left
     * right to pan right
     * press to center position
-* Track Volume level 🔊
+* Track Volume level 🔊 (encoder 32)
     * left for less volume
     * right for more volume
     * press for snap to 0.0 db
@@ -108,10 +114,9 @@ only be described once here and not repeated below.  Only the modal behavior wil
 all display updates (like the song position display) occur at full speed, as if all three Split LEDs were always ON.  When all Split LEDs are OFF and the 
 song is not playing, the text scrolls the slowest.  As each Split LED turns ON in sequence, the LCDs get updated  more and more times every second.  
 Full speed Live display updates occur 10 times per second.
-* The Lock button controls Live's "lock to device" feature for remote scripts. Normally the C4 display follows the selected device and the selected Track.  
-But when you "lock to device" the C4 will stop following selected Track and Device changes until you "unlock from device" and go back to normal 
-device and Track selection following.  This locking feature is more useful in Track - Devices mode where 24 encoders are dedicated to the first 24 
-"device parameters" of the locked device.  See below
+* The Lock button controls Live's "lock to device" feature for remote scripts. Normally the C4 display follows the selected device and the selected Track.  But when you 
+"lock to device" the C4 will stop following selected Track and Device changes until you "unlock from device" and go back to normal device and Track selection following.  
+This locking feature is more useful in Track - Devices mode where 24 encoders are dedicated to the first 24 "device parameters" of the locked device.  See below
 * The Spot Erase button does not control any behavior at this time
 
 <p>The Assignment group has 4 buttons; Marker, Track, Chan Strip, and Function, and 4 LEDs; one for each button.  AS described above</p>
@@ -223,36 +228,66 @@ between session and arrangement view (like TAB on computer keypad)
 6. unsolo all (if at least one track has solo enabled, the Encoder LED ring will be fully lit)
 7. unmute all (if at least one track has mute enabled, the Encoder LED ring will be fully lit)
 8. BTA / Back to arrangement
+
 <img src="images/funcMode_row01.png" alt="C4 detail"/>
+
 9. undo (as many times as Live has something to undo. The Encoder LED ring will be fully lit whenever there's anything to undo)
 10. redo (same but reverse of undo)
 11. unarm all Tracks (if any Tracks are armed for recording, the Encoder LED ring will be fully lit)
 12. See the Song position pointer or Beat position pointer in the second row over encoder 12 and 13. Pressing encoder 12 will switch between beat and spp mode. 
 Turning the encoder scrubs/scrolls through the song (like the jog dial on the MCU).
-13. Loop Length: change the loop length
-14. Loop Start: change the loop start position
-15. Scroll / Zoom: In Session mode this encoder scrolls through the tracks and shows the current track name. In Arrange mode it becomes a Zoom function for 
-the arrangement window view. While still showing the current track name in lower line.
+13. (unused in this mode - its "display segment" is occupied by some of the bars/beats display)
+14. Loop Length: change the loop length
+15. Loop Start: change the loop start position
+16. Scroll / Zoom: 
+    * In Session mode turning this encoder works like faster Track Left and Track Right (Session group) buttons, scrolling the "track selection" through the 
+available tracks in the Session 'left' or 'right' showing the track name of the current selection as it goes. This scrolling can jump selected tracks by turning the 
+knob faster.  If your session has a lot of tracks, you can jump to one end of the track list or the other much more quickly using this knob, than say clicking the Track Right 
+button 35 times to select the session's master track.
+    * In Arrangement mode this encoder becomes a Scroll/Zoom function for the arrangement window view. While still showing the current track name in lower line.
+      * Pressing this encoder button while alt is pressed and the Arrangement view is visible modifies the size of the selected time region "left" by 1
+          * otherwise (when alt not pressed) the position of the playback cursor is moved "left" by 1
+      * Turning this encoder knob left while alt is pressed and the Arrangement view is visible modifies the size of the selected time region "left" by the "knob increment" value
+          * otherwise (when alt not pressed) the position of the playback cursor is moved "left" by the "knob increment" value (faster turn = bigger increment)
+      * Turning this encoder knob right while alt is pressed and the Arrangement view is visible modifies the size of the selected time region "right" by the "knob increment" value
+          * otherwise (when alt not pressed) the position of the playback cursor is moved "right" by the "knob increment" value
+    * [Currently](https://docs.cycling74.com/apiref/lom/application_view/#scroll_view), only the Arranger (and Session) views can be scrolled using this encoder
+    * This script never passes direction 'up' or 'down', only 'left' or 'right', so no difference between (C4 activated) scrolling and zooming behavior in Arrangement view.
+
 <img src="images/funcMode_row02.png" alt="C4 detail"/>
-16. Metronome: enable/disable
-17. Re-enable Automation: If Automation is overwritten (by for example manually changing the track volume on an automated track), the Encoder LED ring 
+
+17. Metronome: enable/disable
+18. Re-enable Automation: If Automation is overwritten (by for example manually changing the track volume on an automated track), the Encoder LED ring 
 will be fully lit. Pressing the encoder re-enables automation.
-18. Scrub Clip. 
+19. Scrub Clip. 
 * Turn the encoder left and right to move the playback "needle" back and forth through the "loop length" (arrangement) clip to
 set the point where the loop-clip will start playback. The "scrubbed loop" length is always less than or equal to Loop length. 
 * Pressing the encoder stops scrubbing.
-19. Change BPM / Tempo in steps of 0.25
+20. (unused)
+21. (unused)
+22. Change BPM / Tempo in steps of 0.25
+    * This knob alone without modifiers, changes tempo in medium "CC value" sized steps 
+    * This knob while shift is pressed, changes tempo in big "CC times 4" sized steps
+    * This knob while ctrl is pressed, changes tempo in tiny "divide CC by 64" sized steps
+
 <img src="images/funcMode_row03.png" alt="C4 detail"/>
-20. Stop ⏹, Play ▶, Continue (Play from song position)
-21. overdub on/off
+
+25. Stop ⏹, 
+26. Play ▶,
+    * This button alone without modifiers, activates "start playing"
+    * This button while shift is pressed, and the song is playing, (also) activates "stop playing"
+    * This button while shift is pressed, and the song is not playing, activates "continue playing" (from position of the playback cursor)
+    * This button while ctrl is pressed, activates "play selection"
+27. Continue (Play from position of the playback cursor)
+28. overdub on/off
 
 <p>The Modifiers button group has 4 buttons; Shift, Option, Control, and Alt, and no associated LEDs.</p>
 
 *  In Song Function mode (Modifiers buttons)
-    * The Shift button controls no behavior
+    * The Shift button controls behavior described above
     * The Option button controls no behavior
-    * The Control button controls no behavior
-    * The Alt button controls no behavior
+    * The Control button controls behavior described above
+    * The Alt button controls behavior described above
 <p>The Parameters button group has 4 buttons; Bank ◀ , Bank ▶, Single ◀, and Single ▶, and no associated LEDs.</p>
 
 *  In Song Function mode (Parameter buttons)
